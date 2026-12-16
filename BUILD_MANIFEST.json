@@ -1,0 +1,11 @@
+{
+  "node": "telegram_bot_build",
+  "repo": "Constellation25/telegram_bot_build",
+  "docker": "Dockerfile",
+  "vercel": "vercel.json",
+  "notebook": "notebooks/telegram_bot_build_aios.ipynb",
+  "canvas": "canvas.html",
+  "sponsorship": "sponsorship.html",
+  "files": 10,
+  "ts": "2026-12-16T12:58:17Z"
+}
