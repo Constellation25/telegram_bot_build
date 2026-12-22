@@ -1,7 +1,14 @@
 {
   "repo": "Constellation25/telegram_bot_build",
+  "stack": [
+    ".json(6)",
+    "no_ext(3)",
+    ".sh(3)",
+    ".html(3)",
+    ".md(2)"
+  ],
   "what_it_does": "Sovereign AIOS Node** \u2022 `Constellation25/telegram_bot_build` \u2022 License: `Apache-2.0",
-  "file_count": 25,
+  "file_count": 26,
   "vercel_url": "https://telegrambotbuild.vercel.app",
   "total_recall_matches": [
     "recovered://ALL-FILES/termux_home/c25_aios/modules/telegram_bot_build/AGENT_INSTRUCTIONS.md",
@@ -9,5 +16,5 @@
     "recovered://ALL-FILES/termux_home/github_sync/telegram_bot_build/AGENT_INSTRUCTIONS.md",
     "recovered://ALL-FILES/termux_home/github_sync/telegram_bot_build/README.md"
   ],
-  "synced_at": "2026-12-21T20:57:50.455443"
+  "synced_at": "2026-12-21T21:00:42.092105"
 }
